@@ -1,0 +1,93 @@
+body {
+  background: #fceff9;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #4a4a4a;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+select, input, textarea {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  padding: 10px;
+  background-color: #6db784;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #57a16c;
+}
+
+.entry {
+  background: #f9f9f9;
+  border-left: 5px solid #6db784;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.entry h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.1rem;
+}
+
+.entry small {
+  color: #666;
+}
+
+/* ✅ Newly Added Styles for Edit/Delete Buttons */
+.entry-buttons {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.entry-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-left: 10px;
+  padding: 4px;
+  color: #444;
+  transition: transform 0.2s ease;
+}
+
+.entry-buttons button:hover {
+  transform: scale(1.2);
+  color: #2b7a78;
+}
