@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌈 Mood Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="journal wrapper">
+    <h1>🌿 Mood Journal</h1>
+
+    <form id="moodForm">
+      <label>How do you feel?</label>
+      <select id="mood">
+        <option value="😊">😊 Happy</option>
+        <option value="😔">😔 Sad</option>
+        <option value="😠">😠 Angry</option>
+        <option value="😌">😌 Calm</option>
+        <option value="🤩">🤩 Excited</option>
+      </select>
+
+      <input required type="date" id="date" />
+      <textarea id="note" placeholder="Write your thoughts..." required></textarea>
+      <button type="submit">Save Mood</button>
+    </form>
+
+    <h2>Your Reflections</h2>
+    <div id="entries"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
